@@ -12,15 +12,17 @@ For beginners, just follow next steps to start mining.
 
 If you have never installed the Rust programming language on your mining machine (PC, laptop), please install it first. Otherwise, go to step 2.
 
-Open a terminal window on Mac / Linux / BSD / Windows, input after prompt sign (usually $ or %):
+To install Rust, open a terminal window on Mac / Linux / BSD / Windows, input after prompt sign (usually $ or %), enter command:
 `
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 `
+
 ## Step 2: Install Hashpoo client
 
 Install Hashpoo client(hashpoo-cli) directly from crates.io
 
 `cargo install hashpoo-cli`
+
 
 ## Step 3: Start mining
 
