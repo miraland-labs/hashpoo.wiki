@@ -12,7 +12,7 @@ For beginners, just follow next steps to start mining.
 
 If you have never installed the Rust programming language on your mining machine (PC, laptop), please install it first. Otherwise, go to step 2.
 
-To install Rust, open a terminal window on Mac / Linux / BSD / Windows, input below command after prompt sign (usually $ or %):
+To install Rust, on Mac/Linux/BSD/Windows, open a terminal window and type the following after the prompt sign (usually $ or %):
 
 `
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
