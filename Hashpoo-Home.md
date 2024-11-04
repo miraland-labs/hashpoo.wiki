@@ -27,8 +27,10 @@ Install Hashpoo client(hashpoo-cli) directly from crates.io
 
 ## Step 3: Start mining
 
-`hpc - url ore.hashspace.me - keypair <path-to-your-keypair.json> mine - threads <8>`
+`hpc - url ore.hashspace.me - keypair path-to-your-keypair.json mine - threads 8`
 
 or
 
-`hpc - url ore.hashspace.me - keypair <path-to-your-keypair.json> turbomine - threads <8>`
+`hpc - url ore.hashspace.me - keypair path-to-your-keypair.json turbomine - threads 8`
+
+Replace the path-to-your-keypair and threads arguments above with your own settings.
