@@ -1,0 +1,22 @@
+Welcome to the Hashpoo wiki!
+
+For beginners, just follow next steps to start mining.
+**Install rust if necessary**
+**Install Hashpoo client**
+**Start mining**
+
+## Step 1: Install Rust if necessary
+
+If you have never installed the Rust programming language on your mining machine (PC, laptop), please install it first. Otherwise, go to step 2.
+Open a terminal window on Mac / Linux / BSD / Windows, input after prompt sign (usually $ or %):
+`
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+`
+## Step 2: Install Hashpoo client
+Install Hashpoo client(hashpoo-cli) directly from crates.io
+`cargo install hashpoo-cli`
+
+**Step 3: Start mining**
+`hpc - url ore.hashspace.me - keypair path-to-your-keypair.json mine - threads 8`
+or
+`hpc - url ore.hashspace.me - keypair path-to-your-keypair.json turbomine - threads 8`
