@@ -13,10 +13,13 @@ Open a terminal window on Mac / Linux / BSD / Windows, input after prompt sign (
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 `
 ## Step 2: Install Hashpoo client
+
 Install Hashpoo client(hashpoo-cli) directly from crates.io
+
 `cargo install hashpoo-cli`
 
-**Step 3: Start mining**
+## Step 3: Start mining
+
 `hpc - url ore.hashspace.me - keypair path-to-your-keypair.json mine - threads 8`
 
 or
