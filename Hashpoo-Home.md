@@ -40,4 +40,4 @@ or
 
 `hpc --url ore.hashspace.me --keypair $HOME/.config/solana/mining-hot-wallet.json turbomine --threads 8`
 
-Replace the keypair and threads arguments above with your own settings if you wish.
+Replace the `--keypair` and `--threads` arguments above with your own settings if you wish.
