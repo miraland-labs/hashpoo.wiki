@@ -6,7 +6,7 @@ For beginners, just follow next steps to start mining.
 
 **2. Install Hashpoo client**
 
-**3. Create a wallet file if necessary**
+**3. Create a wallet file if you do not already have one**
 
 **4. Start mining**
 
@@ -25,11 +25,11 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 `cargo install hashpoo-cli`
 
 
-## Step 3: Create a wallet file if necessary
+## Step 3: Create a wallet file if you do not already have one
 
 `hpc keygen`
 
-A default mining wallet file `mining-hot-wallet.json` is created in the .config/solana directory which is located in your home directory.
+A default mining wallet file `mining-hot-wallet.json` is created in the **.config/solana** directory which is located in your **home directory**.
 
 
 ## Step 4: Start mining
@@ -40,4 +40,4 @@ or
 
 `hpc --url ore.hashspace.me --keypair $HOME/.config/solana/mining-hot-wallet.json turbomine --threads 8`
 
-Replace the keypair and threads arguments above with your own settings if necessary.
+Replace the keypair and threads arguments above with your own settings if you wish.
