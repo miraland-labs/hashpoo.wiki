@@ -20,17 +20,22 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 ## Step 2: Install Hashpoo client
 
-Install Hashpoo client(hashpoo-cli) directly from crates.io
-
 `cargo install hashpoo-cli`
 
 
-## Step 3: Start mining
+## Step 3: Create a wallet file if necessary
 
-`hpc - url ore.hashspace.me - keypair path-to-your-keypair.json mine - threads 8`
+`hpc keygen`
+
+A default mining wallet file `mining-hot-wallet.json` is created in the .config/solana directory which is located in your home directory.
+
+
+## Step 4: Start mining
+
+`hpc --url ore.hashspace.me --keypair $HOME/.config/solana/mining-hot-wallet.json mine - threads 8`
 
 or
 
-`hpc - url ore.hashspace.me - keypair path-to-your-keypair.json turbomine - threads 8`
+`hpc --url ore.hashspace.me --keypair $HOME/.config/solana/mining-hot-wallet.json turbomine --threads 8`
 
-Replace the path-to-your-keypair and threads arguments above with your own settings.
+Replace the keypair and threads arguments above with your own settings if necessary.
