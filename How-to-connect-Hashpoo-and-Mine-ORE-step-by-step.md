@@ -16,9 +16,11 @@ If you have never installed the Rust programming language on your mining machine
 
 To install Rust, on Mac/Linux/BSD/Windows, open a terminal window and type the following after the prompt sign (usually $ or %):
 
-`
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-`
+`curl https://sh.rustup.rs -sSf | sh`
+
+or
+
+`curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
 
 ## Step 2: Install Hashpoo client
 
