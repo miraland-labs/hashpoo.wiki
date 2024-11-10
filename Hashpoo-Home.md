@@ -6,7 +6,9 @@ For beginners, just follow next steps to start mining.
 
 **2. Install Hashpoo client**
 
-**3. Start mining**
+**3. Create a wallet file if necessary**
+
+**4. Start mining**
 
 ## Step 1: Install Rust if necessary
 
