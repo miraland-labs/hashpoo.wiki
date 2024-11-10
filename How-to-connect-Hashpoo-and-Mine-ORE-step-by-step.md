@@ -1,6 +1,6 @@
 Welcome to the Hashpoo wiki!
 
-For beginners, just follow next steps to start mining.
+For beginners, just follow next steps to start ORE mining.
 
 **1. Install rust if necessary**
 
