@@ -43,7 +43,7 @@ upon completion, go to **Step 2**.
 A default mining wallet file `mining-hot-wallet.json` is created in the **.config/solana** directory which is located in your **home directory**.
 
 
-## Step 4 - Start mining
+## Step 4 - Start mining ORE
 
 `hpc --url ore.hashspace.me --keypair $HOME/.config/solana/mining-hot-wallet.json mine - threads 8`
 
